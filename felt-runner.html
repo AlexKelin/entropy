@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Felt Runner — Casino Dealer Training &amp; Table Games Lab | ENTROPY LLC</title>
   <meta name="description"
-    content="Felt Runner by ENTROPY LLC is a professional casino dealer training simulator and table-games lab covering Blackjack, Spanish 21, Roulette, Poker, Baccarat, Pai Gow Poker, Three Card Poker, and Burn It™ on iOS and Android." />
+    content="Felt Runner by ENTROPY LLC is a professional casino dealer training simulator and table-games lab covering Blackjack, Spanish 21, Roulette, Poker, Baccarat, Pai Gow Poker, Three Card Poker, Craps, and Jackpot Hold'em on iOS and Android." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://www.entropyconcepts.com/felt-runner" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
@@ -17,13 +17,13 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.entropyconcepts.com/felt-runner" />
   <meta property="og:title" content="Felt Runner — Casino Dealer Training &amp; Table Games Lab | ENTROPY LLC" />
-  <meta property="og:description" content="Master 8 casino table games from both sides of the felt. Dealer simulators, payout speed math, House Way hand setting, side-pot arithmetic, and 1v1 practice." />
+  <meta property="og:description" content="Master 9 casino table games from both sides of the felt. Dealer simulators, payout speed math, House Way hand setting, side-pot arithmetic, Craps payouts, and 1v1 practice." />
   <meta property="og:image" content="https://www.entropyconcepts.com/logos/FR_icon_1024_1024.png" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Felt Runner — Casino Dealer Training &amp; Table Games Lab | ENTROPY LLC" />
-  <meta name="twitter:description" content="Master 8 casino table games from both sides of the felt on iOS and Android." />
+  <meta name="twitter:description" content="Master 9 casino table games from both sides of the felt on iOS and Android." />
   <meta name="twitter:image" content="https://www.entropyconcepts.com/logos/FR_icon_1024_1024.png" />
 
   <style>
@@ -37,7 +37,7 @@
       --noir-400: #71717f; --noir-500: #53535f; --noir-600: #3f3f47; --noir-700: #2c2c32;
       --noir-800: #1c1c21; --noir-850: #151519; --noir-900: #0e0e11; --noir-950: #08080a;
       --neon-cyan: #00e5ff; --neon-green: #00ff88; --neon-amber: #ff9500; --neon-pink: #ff0066;
-      --neon-yellow: #ffea00; --neon-violet: #a855f7; --neon-red: #ff2a55; --neon-flame: #ff5e3a;
+      --neon-teal: #2dd4bf; --neon-yellow: #ffea00; --neon-violet: #a855f7; --neon-red: #ff2a55; --neon-flame: #ff5e3a;
     }
 
     *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
@@ -162,11 +162,11 @@
     .pillar__text { font-size:.875rem; color:var(--noir-400); line-height:1.68; }
 
     /* ========================================
-       8 GAMES CATALOG GRID
+       9 GAMES CATALOG GRID
        ======================================== */
     .games-grid { display:grid; grid-template-columns:1fr; gap:1.25rem; }
     @media(min-width:640px) { .games-grid { grid-template-columns:repeat(2,1fr); } }
-    @media(min-width:1024px) { .games-grid { grid-template-columns:repeat(4,1fr); } }
+    @media(min-width:1024px) { .games-grid { grid-template-columns:repeat(3,1fr); } }
 
     .game-card { position:relative; display:flex; flex-direction:column; padding:1.5rem; border-radius:.75rem; background:linear-gradient(165deg,rgba(22,22,27,.85) 0%,rgba(10,10,13,.95) 100%); border:1px solid var(--card-border,rgba(200,200,208,.12)); overflow:hidden; transition:transform .3s, box-shadow .3s, border-color .3s; }
     .game-card::before { content:''; position:absolute; top:0; left:0; right:0; height:2px; background:var(--card-neon,#00e5ff); opacity:.85; }
@@ -218,7 +218,7 @@
 
         <div class="navbar__links">
           <a href="#modes" class="nav-link">Training Modes</a>
-          <a href="#games" class="nav-link">8 Games</a>
+          <a href="#games" class="nav-link">9 Games</a>
           <a href="support.html#felt-runner-support" class="nav-link">Support</a>
           <a href="https://apps.apple.com/us/app/feltrunner/id6824447210" target="_blank" rel="noopener" class="nav-link nav-link--cta">App Store ↗</a>
           <a href="https://play.google.com/store/apps/details?id=com.feltrunner.app&pcampaignid=web_share" target="_blank" rel="noopener" class="nav-link nav-link--cta">Google Play ↗</a>
@@ -235,7 +235,7 @@
     <div id="mobile-menu" class="mobile-menu">
       <div class="mobile-menu__inner">
         <a href="#modes">Training Modes</a>
-        <a href="#games">8 Casino Games</a>
+        <a href="#games">9 Casino Games</a>
         <a href="support.html#felt-runner-support">App Support</a>
         <a href="https://apps.apple.com/us/app/feltrunner/id6824447210" target="_blank" rel="noopener">Download on App Store ↗</a>
         <a href="https://play.google.com/store/apps/details?id=com.feltrunner.app&pcampaignid=web_share" target="_blank" rel="noopener">Download on Google Play ↗</a>
@@ -269,7 +269,7 @@
         </h1>
 
         <p class="hero__sub">
-          The professional casino dealer training simulator and table-games lab. Master rules, payout speed math, House Way hand setting, side-pot arithmetic, basic strategy, and full table procedures across 8 casino games.
+          The professional casino dealer training simulator and table-games lab. Master rules, payout speed math, House Way hand setting, side-pot arithmetic, basic strategy, and full table procedures across 9 casino games.
         </p>
 
         <!-- Store Buttons -->
@@ -297,7 +297,7 @@
 
         <div class="hero__stats">
           <div>
-            <div class="stat__val">8</div>
+            <div class="stat__val">9</div>
             <div class="stat__label">Casino Table Games</div>
           </div>
           <div>
@@ -342,7 +342,7 @@
             <span class="pillar__tag">Speed Math &amp; Payouts</span>
             <h3 class="pillar__title">Instant Felt Arithmetic</h3>
             <p class="pillar__text">
-              Build automatic reflexes on Roulette picture bets and full-table chip payouts, Pot-Limit Omaha pot-sized raises, multi-way all-in Side Pots (Main, Side 1 &amp; Side 2), and rapid 2-to-6 card hand-total speed drills.
+              Build automatic reflexes on Roulette picture bets and full-table chip payouts, Craps Place/Odds and Proposition payouts, Pot-Limit Omaha pot-sized raises, multi-way all-in Side Pots, and rapid hand-total speed drills.
             </p>
           </div>
 
@@ -367,7 +367,7 @@
 
     <hr class="rule-glow" aria-hidden="true" />
 
-    <!-- ======================== 8 GAMES SHOWCASE ======================== -->
+    <!-- ======================== 9 GAMES SHOWCASE ======================== -->
     <section id="games" class="section">
       <div class="container">
         <div class="section__header reveal">
@@ -375,7 +375,7 @@
             <div class="marker-dot"></div>
             <span class="section__label">02 — Complete Curriculum</span>
           </div>
-          <h2 class="section__title">Eight casino games. One training lab.</h2>
+          <h2 class="section__title">Nine casino games. One training lab.</h2>
           <p class="section__desc">
             Every game in Felt Runner is engineered around authentic pit procedures, true shoe compositions, and exact casino paytables.
           </p>
@@ -454,7 +454,7 @@
           </div>
 
           <!-- 5. Baccarat -->
-          <div class="game-card reveal" style="--card-neon:var(--neon-yellow); --card-border:rgba(255,234,0,.25); --card-glow:rgba(255,234,0,.2);">
+          <div class="game-card reveal" style="--card-neon:var(--neon-teal); --card-border:rgba(45,212,191,.25); --card-glow:rgba(45,212,191,.2);">
             <div class="game-card__top">
               <span class="game-card__suit">❖</span>
               <span class="game-card__count">3 Modules</span>
@@ -493,7 +493,7 @@
               <span class="game-card__suit">◈</span>
               <span class="game-card__count">3 Modules</span>
             </div>
-            <h3 class="game-card__title">3 CARD POKER</h3>
+            <h3 class="game-card__title">THREE CARD POKER</h3>
             <p class="game-card__desc">
               Train Queen-high dealer qualifying, 3-card hand hierarchy (Straight beats Flush), Ante Bonus vs Pair Plus paytables, optimal Q-6-4 strategy, and full table dealing.
             </p>
@@ -504,20 +504,37 @@
             </div>
           </div>
 
-          <!-- 8. Burn It -->
-          <div class="game-card reveal" style="--card-neon:var(--neon-flame); --card-border:rgba(255,94,58,.32); --card-glow:rgba(255,94,58,.22);">
+          <!-- 8. Craps -->
+          <div class="game-card reveal" style="--card-neon:var(--neon-yellow); --card-border:rgba(255,234,0,.28); --card-glow:rgba(255,234,0,.2);">
             <div class="game-card__top">
-              <span class="game-card__suit">🔥</span>
-              <span class="game-card__count">2 Modules</span>
+              <span class="game-card__suit">⚄</span>
+              <span class="game-card__count">Dice &amp; Payouts</span>
             </div>
-            <h3 class="game-card__title">BURN IT™</h3>
+            <h3 class="game-card__title">CRAPS</h3>
             <p class="game-card__desc">
-              Learn and play ENTROPY LLC's original multi-phase high-card shoe game — featuring Royal Instant Win on Ace, the 50% Strike fee, Free Burn, 2X Outburn, and Match the Dealer.
+              Master the craps layout, Pass/Don't Pass and Come bets, True Odds, Place &amp; Buy bet payouts, Hardways and Proposition math, and fast stick/base dealer calculations.
             </p>
             <div class="game-card__pills">
-              <span class="game-pill">Official Rules</span>
-              <span class="game-pill">Play 1v1</span>
-              <span class="game-pill"><a href="burn-it.html" style="color:var(--neon-flame);">Game Hub →</a></span>
+              <span class="game-pill">Rules &amp; Layout</span>
+              <span class="game-pill">Place &amp; Odds</span>
+              <span class="game-pill">Prop Math</span>
+            </div>
+          </div>
+
+          <!-- 9. Jackpot Hold'em -->
+          <div class="game-card reveal" style="--card-neon:var(--neon-flame); --card-border:rgba(255,94,58,.32); --card-glow:rgba(255,94,58,.22);">
+            <div class="game-card__top">
+              <span class="game-card__suit">★</span>
+              <span class="game-card__count">Table Poker</span>
+            </div>
+            <h3 class="game-card__title">JACKPOT HOLD'EM</h3>
+            <p class="game-card__desc">
+              Train casino table Hold'em procedures: Ante, X-Tra Bonus, and progressive side wagers, pre-flop &amp; post-flop Play raises, 5-card hand evaluation, and dealer payout settlement.
+            </p>
+            <div class="game-card__pills">
+              <span class="game-pill">Rules &amp; Paytables</span>
+              <span class="game-pill">Hand Evaluation</span>
+              <span class="game-pill">Dealer Settlement</span>
             </div>
           </div>
 
@@ -547,9 +564,9 @@
           </div>
           <div>
             <div class="arch-item__kicker">Flexible Access</div>
-            <h3 class="arch-item__title">Unlock Per Game or All 8</h3>
+            <h3 class="arch-item__title">Unlock Per Game or All 9</h3>
             <p class="arch-item__text">
-              Explore core rules and modules for free, unlock individual games one-time, or unlock all 8 games with a Monthly Pass or Lifetime access.
+              Explore core rules and modules for free, unlock individual games one-time, or unlock all 9 games with a Monthly Pass or Lifetime access.
             </p>
           </div>
         </div>
