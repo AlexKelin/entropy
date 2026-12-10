@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Felt Runner — Casino Dealer Training &amp; Table Games Lab | ENTROPY LLC</title>
   <meta name="description"
-    content="Felt Runner by ENTROPY LLC is a professional casino dealer training simulator and table-games lab covering Blackjack, Spanish 21, Roulette, Poker, Baccarat, Pai Gow Poker, Three Card Poker, Craps, and Jackpot Hold'em on iOS and Android." />
+    content="Felt Runner by ENTROPY LLC is the casino table games training lab built for dealers, dealer-school students, and serious players — covering Blackjack, Spanish 21, Roulette, Craps, Poker (NLH &amp; PLO), Baccarat, Pai Gow Poker, Burn It™, and the Carnival Games Hub on iOS and Android." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://www.entropyconcepts.com/felt-runner" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
@@ -17,13 +17,13 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.entropyconcepts.com/felt-runner" />
   <meta property="og:title" content="Felt Runner — Casino Dealer Training &amp; Table Games Lab | ENTROPY LLC" />
-  <meta property="og:description" content="Master casino table games from both sides of the felt. Dealer simulators, payout speed math, House Way hand setting, side-pot arithmetic, Craps payouts, and 1v1 practice." />
+  <meta property="og:description" content="Practice rules, basic strategy, rapid payout math, hand reading, and multi-seat table procedures across Core Table Games and the Carnival Games Hub." />
   <meta property="og:image" content="https://www.entropyconcepts.com/logos/FR_icon_1024_1024.png" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Felt Runner — Casino Dealer Training &amp; Table Games Lab | ENTROPY LLC" />
-  <meta name="twitter:description" content="Master casino table games from both sides of the felt on iOS and Android." />
+  <meta name="twitter:description" content="The casino table games training lab for dealers, dealer-school students, and serious players on iOS and Android." />
   <meta name="twitter:image" content="https://www.entropyconcepts.com/logos/FR_icon_1024_1024.png" />
 
   <style>
@@ -164,9 +164,28 @@
     /* ========================================
        GAMES CATALOG GRID
        ======================================== */
+    .catalog-subhead { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.75rem; margin-bottom:1.25rem; }
+    .catalog-subhead__title { font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.28em; text-transform:uppercase; color:var(--neon-cyan); }
+    .catalog-subhead__note { font-size:.8125rem; color:var(--noir-400); }
+
     .games-grid { display:grid; grid-template-columns:1fr; gap:1.25rem; }
     @media(min-width:640px) { .games-grid { grid-template-columns:repeat(2,1fr); } }
-    @media(min-width:1024px) { .games-grid { grid-template-columns:repeat(3,1fr); } }
+    @media(min-width:1024px) { .games-grid { grid-template-columns:repeat(4,1fr); } }
+
+    .carnival-hub { margin-top:2.75rem; padding:2rem; border-radius:.875rem; background:linear-gradient(165deg,rgba(255,42,85,.07) 0%,rgba(22,22,27,.88) 45%,rgba(10,10,13,.96) 100%); border:1px solid rgba(255,42,85,.28); position:relative; overflow:hidden; }
+    .carnival-hub::before { content:''; position:absolute; top:0; left:0; right:0; height:2px; background:linear-gradient(90deg,var(--neon-red),var(--neon-flame),var(--neon-amber)); opacity:.9; }
+    .carnival-hub__head { display:flex; flex-direction:column; gap:.5rem; margin-bottom:1.5rem; }
+    .carnival-hub__kicker { font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:.28em; text-transform:uppercase; color:var(--neon-flame); }
+    .carnival-hub__title { font-family:'Orbitron',sans-serif; font-size:1.35rem; font-weight:800; letter-spacing:.06em; color:var(--noir-50); }
+    .carnival-hub__desc { font-size:.875rem; color:var(--noir-300); line-height:1.65; max-width:46rem; }
+    .carnival-grid { display:grid; grid-template-columns:1fr; gap:.875rem; }
+    @media(min-width:640px) { .carnival-grid { grid-template-columns:repeat(2,1fr); } }
+    @media(min-width:1024px) { .carnival-grid { grid-template-columns:repeat(5,1fr); } }
+    .carnival-tile { padding:1.1rem 1rem; border-radius:.625rem; background:rgba(14,14,17,.85); border:1px solid rgba(255,255,255,.08); transition:border-color .25s, transform .25s; display:flex; flex-direction:column; gap:.45rem; }
+    .carnival-tile:hover { border-color:rgba(255,94,58,.45); transform:translateY(-2px); }
+    .carnival-tile__icon { font-size:1.15rem; color:var(--neon-flame); line-height:1; }
+    .carnival-tile__name { font-family:'Orbitron',sans-serif; font-size:.8rem; font-weight:800; letter-spacing:.05em; color:var(--noir-100); line-height:1.3; }
+    .carnival-hub__pills { margin-top:1.35rem; padding-top:1.1rem; border-top:1px solid rgba(255,255,255,.07); display:flex; flex-wrap:wrap; gap:.45rem; }
 
     .game-card { position:relative; display:flex; flex-direction:column; padding:1.5rem; border-radius:.75rem; background:linear-gradient(165deg,rgba(22,22,27,.85) 0%,rgba(10,10,13,.95) 100%); border:1px solid var(--card-border,rgba(200,200,208,.12)); overflow:hidden; transition:transform .3s, box-shadow .3s, border-color .3s; }
     .game-card::before { content:''; position:absolute; top:0; left:0; right:0; height:2px; background:var(--card-neon,#00e5ff); opacity:.85; }
@@ -269,7 +288,7 @@
         </h1>
 
         <p class="hero__sub">
-          The professional casino dealer training simulator and table-games lab. Master rules, payout speed math, House Way hand setting, side-pot arithmetic, basic strategy, and full table procedures across major casino table games.
+          The casino table games training lab built for dealers, dealer-school students, and serious players. Practice rules, basic strategy, rapid payout math, hand reading, and multi-seat table procedures — all in one place.
         </p>
 
         <!-- Store Buttons -->
@@ -330,7 +349,7 @@
             <span class="pillar__tag">Dealer Simulators</span>
             <h3 class="pillar__title">Run Full Multi-Seat Tables</h3>
             <p class="pillar__text">
-              Step behind the box across Blackjack, Spanish 21, NL Hold'em Poker, Punto Banco Baccarat, Pai Gow Poker, and Three Card Poker. Call naturals, check dealer qualifiers, manage burn cards, calculate 5% commissions, and settle every seat in order.
+              Step behind the box across Blackjack, Spanish 21, 1/2 NLH Poker, Punto Banco &amp; EZ Baccarat, Pai Gow Poker, Burn It™, and the Carnival Games Hub. Call naturals, check qualifiers, manage burn cards, calculate commissions, and settle every seat in order.
             </p>
           </div>
 
@@ -338,7 +357,7 @@
             <span class="pillar__tag">Speed Math &amp; Payouts</span>
             <h3 class="pillar__title">Instant Felt Arithmetic</h3>
             <p class="pillar__text">
-              Build automatic reflexes on Roulette picture bets and full-table chip payouts, Craps Place/Odds and Proposition payouts, Pot-Limit Omaha pot-sized raises, multi-way all-in Side Pots, and rapid hand-total speed drills.
+              Build automatic reflexes on 3:2 &amp; 6:5 Blackjack payouts, Roulette picture bets and an interactive American 0/00 wheel table, Craps payout, press &amp; across drills, PLO pot sizing, multi-way all-in Side Pots, and rapid hand-total speed math.
             </p>
           </div>
 
@@ -346,15 +365,15 @@
             <span class="pillar__tag">House Way &amp; Strategy</span>
             <h3 class="pillar__title">Zero-Hesitation Decision Making</h3>
             <p class="pillar__text">
-              Practice splitting 7-card Pai Gow hands into 2-card Low and 5-card High with live House Way feedback and foul detection, or drill every Blackjack and Spanish 21 basic strategy spot against any dealer upcard.
+              Practice splitting 7-card Pai Gow hands into 2-card Low and 5-card High with live House Way feedback and foul detection, drill Blackjack and Spanish 21 basic strategy charts &amp; tests, or master Craps with a guided felt map and 60-term stick-call quiz.
             </p>
           </div>
 
           <div class="pillar reveal">
-            <span class="pillar__tag">Play 1v1 &amp; Rulebooks</span>
+            <span class="pillar__tag">Play 1v1 &amp; Live Coach</span>
             <h3 class="pillar__title">Learn From Both Sides of the Felt</h3>
             <p class="pillar__text">
-              Each game includes a concise Rules &amp; Essentials reference plus a 1v1 playable table ($5–$1,000 virtual bankroll) with real shoe physics, side bets, and optional real-time strategy hints.
+              Every game includes concise official rules plus a 1v1 practice table with real shoe physics, side bets, and an optional live strategy coach so you can sharpen both player decisions and dealer procedures.
             </p>
           </div>
         </div>
@@ -377,22 +396,26 @@
           </p>
         </div>
 
+        <div class="catalog-subhead reveal">
+          <span class="catalog-subhead__title">Core Table Games</span>
+        </div>
+
         <div class="games-grid">
 
           <!-- 1. Blackjack -->
           <div class="game-card reveal" style="--card-neon:var(--neon-cyan); --card-border:rgba(0,229,255,.25); --card-glow:rgba(0,229,255,.2);">
             <div class="game-card__top">
               <span class="game-card__suit">♠</span>
-              <span class="game-card__count">6 Modules</span>
+              <span class="game-card__count">Core Table</span>
             </div>
             <h3 class="game-card__title">BLACKJACK</h3>
             <p class="game-card__desc">
-              Complete 6-deck shoe training: hard/soft/pair strategy charts, timed strategy quizzes, flashing card-total speed math, 1v1 practice, and full multi-seat Dealer Simulator.
+              Basic strategy chart &amp; test, hand-total speed math, 3:2 &amp; 6:5 payout drills, 1v1 play, and full multi-seat dealer simulator.
             </p>
             <div class="game-card__pills">
-              <span class="game-pill">Rules</span>
-              <span class="game-pill">Strategy Chart</span>
-              <span class="game-pill">Speed Math</span>
+              <span class="game-pill">Strategy Chart &amp; Test</span>
+              <span class="game-pill">3:2 &amp; 6:5 Math</span>
+              <span class="game-pill">Play 1v1</span>
               <span class="game-pill">Dealer Sim</span>
             </div>
           </div>
@@ -401,15 +424,15 @@
           <div class="game-card reveal" style="--card-neon:var(--neon-green); --card-border:rgba(0,255,136,.25); --card-glow:rgba(0,255,136,.2);">
             <div class="game-card__top">
               <span class="game-card__suit">♣</span>
-              <span class="game-card__count">6 Modules</span>
+              <span class="game-card__count">Core Table</span>
             </div>
             <h3 class="game-card__title">SPANISH 21</h3>
             <p class="game-card__desc">
-              48-card Spanish deck (no 10s) with H17 &amp; S17 charts, Double Down Rescue, Redouble, 5/6/7-card 21 bonus payouts, Match the Dealer math, and full S21 Dealer Simulator.
+              48-card Spanish deck training with Bonus &amp; Match-the-Dealer math, H17/S17 strategy, 1v1 play, and multi-seat dealer simulator.
             </p>
             <div class="game-card__pills">
-              <span class="game-pill">H17 / S17 Charts</span>
-              <span class="game-pill">Bonus Math</span>
+              <span class="game-pill">Strategy</span>
+              <span class="game-pill">Bonus &amp; Match Math</span>
               <span class="game-pill">Play 1v1</span>
               <span class="game-pill">Dealer Sim</span>
             </div>
@@ -419,121 +442,148 @@
           <div class="game-card reveal" style="--card-neon:var(--neon-amber); --card-border:rgba(255,149,0,.25); --card-glow:rgba(255,149,0,.2);">
             <div class="game-card__top">
               <span class="game-card__suit">◎</span>
-              <span class="game-card__count">2 Modules</span>
+              <span class="game-card__count">Core Table</span>
             </div>
             <h3 class="game-card__title">ROULETTE</h3>
             <p class="game-card__desc">
-              Master inside bets, complex multi-chip picture bets, and rapid payout calculation when multiple stacks hit around a winning number on the layout.
+              Picture bets guide, rapid inside &amp; multi-stack payout math drills, and an interactive American 0/00 table with animated wheel.
             </p>
             <div class="game-card__pills">
-              <span class="game-pill">Picture Bets Guide</span>
-              <span class="game-pill">Table Payout Drill</span>
+              <span class="game-pill">Picture Bets</span>
+              <span class="game-pill">Payout Math</span>
+              <span class="game-pill">0/00 Wheel Table</span>
             </div>
           </div>
 
-          <!-- 4. Poker -->
+          <!-- 4. Craps -->
+          <div class="game-card reveal" style="--card-neon:var(--neon-yellow); --card-border:rgba(255,234,0,.28); --card-glow:rgba(255,234,0,.2);">
+            <div class="game-card__top">
+              <span class="game-card__suit">⚄</span>
+              <span class="game-card__count">Core Table</span>
+            </div>
+            <h3 class="game-card__title">CRAPS</h3>
+            <p class="game-card__desc">
+              Guided beginner course with interactive felt map, 60-term stick-call quiz, payout &amp; press math, roll flow, and across drills.
+            </p>
+            <div class="game-card__pills">
+              <span class="game-pill">Felt Map Course</span>
+              <span class="game-pill">Stick-Call Quiz</span>
+              <span class="game-pill">Payout &amp; Press</span>
+              <span class="game-pill">Across Drills</span>
+            </div>
+          </div>
+
+          <!-- 5. Poker (NLH & PLO) -->
           <div class="game-card reveal" style="--card-neon:var(--neon-pink); --card-border:rgba(255,0,102,.25); --card-glow:rgba(255,0,102,.2);">
             <div class="game-card__top">
               <span class="game-card__suit">♦</span>
-              <span class="game-card__count">7 Modules</span>
+              <span class="game-card__count">Core Table</span>
             </div>
-            <h3 class="game-card__title">POKER</h3>
+            <h3 class="game-card__title">POKER (NLH &amp; PLO)</h3>
             <p class="game-card__desc">
-              Texas Hold'em &amp; Pot-Limit Omaha dealer training: 2-to-9 player board reading, PLO pot-sized raise math, 3-to-6 player all-in Side Pot breakdowns, rules quiz, and 1/2 NL Dealer Simulator.
+              Hand rankings, 2–9 player showdowns, PLO pot sizing, side-pot math, rules quiz, and 1/2 NLH dealer simulator.
             </p>
             <div class="game-card__pills">
               <span class="game-pill">Showdowns</span>
               <span class="game-pill">PLO Pot Math</span>
               <span class="game-pill">Side Pots</span>
-              <span class="game-pill">Dealer Sim</span>
+              <span class="game-pill">1/2 NLH Sim</span>
             </div>
           </div>
 
-          <!-- 5. Baccarat -->
+          <!-- 6. Baccarat -->
           <div class="game-card reveal" style="--card-neon:var(--neon-teal); --card-border:rgba(45,212,191,.25); --card-glow:rgba(45,212,191,.2);">
             <div class="game-card__top">
               <span class="game-card__suit">❖</span>
-              <span class="game-card__count">3 Modules</span>
+              <span class="game-card__count">Core Table</span>
             </div>
             <h3 class="game-card__title">BACCARAT</h3>
             <p class="game-card__desc">
-              Lock in the Punto Banco third-card tableau. Drill rapid coup-by-coup draw/stand calls, natural 8 &amp; 9 recognition, 5% Banker commission math, and full table settlement.
+              Third-card draw drill, tableau rules, natural 8 &amp; 9 calls, and full Punto Banco / EZ Baccarat dealer simulator.
             </p>
             <div class="game-card__pills">
-              <span class="game-pill">Tableau Rules</span>
               <span class="game-pill">3rd-Card Drill</span>
-              <span class="game-pill">Dealer Sim</span>
+              <span class="game-pill">Punto Banco</span>
+              <span class="game-pill">EZ Baccarat Sim</span>
             </div>
           </div>
 
-          <!-- 6. Pai Gow Poker -->
+          <!-- 7. Pai Gow Poker -->
           <div class="game-card reveal" style="--card-neon:var(--neon-violet); --card-border:rgba(168,85,247,.32); --card-glow:rgba(168,85,247,.22);">
             <div class="game-card__top">
               <span class="game-card__suit">✦</span>
-              <span class="game-card__count">4 Modules</span>
+              <span class="game-card__count">Core Table</span>
             </div>
             <h3 class="game-card__title">PAI GOW POKER</h3>
             <p class="game-card__desc">
-              53-card Joker deck training: interactive 7-card House Way hand setting with foul prevention, dice cup seat counting, copy resolution, 5% commission, and 1v1 play.
+              53-card Joker 1v1 play, interactive 7-card House Way hand setting with foul prevention, and full dealer simulator.
             </p>
             <div class="game-card__pills">
-              <span class="game-pill">House Way Drill</span>
+              <span class="game-pill">House Way</span>
               <span class="game-pill">Play 1v1</span>
               <span class="game-pill">Dealer Sim</span>
             </div>
           </div>
 
-          <!-- 7. Three Card Poker -->
-          <div class="game-card reveal" style="--card-neon:var(--neon-red); --card-border:rgba(255,42,85,.28); --card-glow:rgba(255,42,85,.2);">
-            <div class="game-card__top">
-              <span class="game-card__suit">◈</span>
-              <span class="game-card__count">3 Modules</span>
-            </div>
-            <h3 class="game-card__title">THREE CARD POKER</h3>
-            <p class="game-card__desc">
-              Train Queen-high dealer qualifying, 3-card hand hierarchy (Straight beats Flush), Ante Bonus vs Pair Plus paytables, optimal Q-6-4 strategy, and full table dealing.
-            </p>
-            <div class="game-card__pills">
-              <span class="game-pill">Paytables</span>
-              <span class="game-pill">Play 1v1</span>
-              <span class="game-pill">Dealer Sim</span>
-            </div>
-          </div>
-
-          <!-- 8. Craps -->
-          <div class="game-card reveal" style="--card-neon:var(--neon-yellow); --card-border:rgba(255,234,0,.28); --card-glow:rgba(255,234,0,.2);">
-            <div class="game-card__top">
-              <span class="game-card__suit">⚄</span>
-              <span class="game-card__count">Dice &amp; Payouts</span>
-            </div>
-            <h3 class="game-card__title">CRAPS</h3>
-            <p class="game-card__desc">
-              Master the craps layout, Pass/Don't Pass and Come bets, True Odds, Place &amp; Buy bet payouts, Hardways and Proposition math, and fast stick/base dealer calculations.
-            </p>
-            <div class="game-card__pills">
-              <span class="game-pill">Rules &amp; Layout</span>
-              <span class="game-pill">Place &amp; Odds</span>
-              <span class="game-pill">Prop Math</span>
-            </div>
-          </div>
-
-          <!-- 9. Jackpot Hold'em -->
+          <!-- 8. Burn It -->
           <div class="game-card reveal" style="--card-neon:var(--neon-flame); --card-border:rgba(255,94,58,.32); --card-glow:rgba(255,94,58,.22);">
             <div class="game-card__top">
-              <span class="game-card__suit">★</span>
-              <span class="game-card__count">Table Poker</span>
+              <span class="game-card__suit">🔥</span>
+              <span class="game-card__count">Core Table</span>
             </div>
-            <h3 class="game-card__title">JACKPOT HOLD'EM</h3>
+            <h3 class="game-card__title">BURN IT™</h3>
             <p class="game-card__desc">
-              Train casino table Hold'em procedures: Ante, X-Tra Bonus, and progressive side wagers, pre-flop &amp; post-flop Play raises, 5-card hand evaluation, and dealer payout settlement.
+              Official rules, 1v1 play, multi-seat dealer simulator, and live table training video for ENTROPY LLC's original high-card shoe game.
             </p>
             <div class="game-card__pills">
-              <span class="game-pill">Rules &amp; Paytables</span>
-              <span class="game-pill">Hand Evaluation</span>
-              <span class="game-pill">Dealer Settlement</span>
+              <span class="game-pill">Official Rules</span>
+              <span class="game-pill">Play 1v1</span>
+              <span class="game-pill">Dealer Sim</span>
+              <span class="game-pill">Training Video</span>
             </div>
           </div>
 
+        </div>
+
+        <!-- Carnival Games Hub -->
+        <div class="carnival-hub reveal">
+          <div class="carnival-hub__head">
+            <span class="carnival-hub__kicker">Specialty &amp; Pit Poker</span>
+            <h3 class="carnival-hub__title">CARNIVAL GAMES HUB</h3>
+            <p class="carnival-hub__desc">
+              Every Carnival game includes official rules, a 1v1 practice table with a live strategy coach, and a full multi-seat dealer simulator.
+            </p>
+          </div>
+
+          <div class="carnival-grid">
+            <div class="carnival-tile">
+              <span class="carnival-tile__icon">◈</span>
+              <div class="carnival-tile__name">Three Card Poker</div>
+            </div>
+            <div class="carnival-tile">
+              <span class="carnival-tile__icon">★</span>
+              <div class="carnival-tile__name">Jackpot Hold'em</div>
+            </div>
+            <div class="carnival-tile">
+              <span class="carnival-tile__icon">♠</span>
+              <div class="carnival-tile__name">Ultimate Texas Hold'em</div>
+            </div>
+            <div class="carnival-tile">
+              <span class="carnival-tile__icon">✚</span>
+              <div class="carnival-tile__name">Criss Cross Poker</div>
+            </div>
+            <div class="carnival-tile">
+              <span class="carnival-tile__icon">♦</span>
+              <div class="carnival-tile__name">Mississippi Stud</div>
+            </div>
+          </div>
+
+          <div class="carnival-hub__pills">
+            <span class="game-pill">Official Rules</span>
+            <span class="game-pill">1v1 Practice Table</span>
+            <span class="game-pill">Live Strategy Coach</span>
+            <span class="game-pill">Multi-Seat Dealer Sim</span>
+          </div>
         </div>
       </div>
     </section>
@@ -559,10 +609,10 @@
             </p>
           </div>
           <div>
-            <div class="arch-item__kicker">Flexible Access</div>
-            <h3 class="arch-item__title">Unlock Per Game or All Games</h3>
+            <div class="arch-item__kicker">Individuals &amp; Teams</div>
+            <h3 class="arch-item__title">Flexible &amp; Organization Access</h3>
             <p class="arch-item__text">
-              Explore core rules and modules for free, unlock individual games one-time, or unlock all games with a Monthly Pass or Lifetime access.
+              Unlock individual games, subscribe for full access (Monthly or 6-Month with a 3-day free trial), or activate via Casino / Organization Access provided by your employer or dealer school.
             </p>
           </div>
         </div>
